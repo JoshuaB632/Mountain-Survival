@@ -1,3 +1,4 @@
+
 # Mountain-Survival
 
 ## Table of Contents
@@ -28,7 +29,7 @@ This small demo program was designed as a final project for my Python for Progra
 ### Sample Run
 
 Presentation I gave covering the initial goals, design choices, python features, project files, and demo runs: 
-[![Final Project Presentation (Mountain Survival)](https://youtu.be/c6GGskBeqdw)](https://youtu.be/c6GGskBeqdw)
+[![Final Project Presentation (Mountain Survival)](<img width="1161" height="649" alt="Screenshot 2026-12-11 213052" src="https://github.com/user-attachments/assets/faf58618-e8b3-45db-9056-8ac2d26048e6" />)](https://youtu.be/c6GGskBeqdw)
 
 Separate video showing demo runs:
 [![Final Project Test Cases (Mountain Adventure)](https://youtu.be/kjSD4U1hgsE)](https://youtu.be/kjSD4U1hgsE)
