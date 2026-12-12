@@ -28,11 +28,13 @@ This small demo program was designed as a final project for my Python for Progra
 
 ### Sample Run
 
-Presentation I gave covering the initial goals, design choices, python features, project files, and demo runs: 
-[![Final Project Presentation (Mountain Survival)]](https://youtu.be/c6GGskBeqdw)
+Presentation I gave covering the initial goals, design choices, python features, project files, and demo runs:
+
+[Final Project Presentation (Mountain Survival)](https://youtu.be/c6GGskBeqdw)
 
 Separate video showing demo runs:
-[![Final Project Test Cases (Mountain Adventure)]](https://youtu.be/kjSD4U1hgsE)
+
+[Final Project Test Cases (Mountain Adventure)](https://youtu.be/kjSD4U1hgsE)
 
 Presentation Slides from first video:
 [Mountain Adventure (DEMO) Slides.pptx](https://github.com/user-attachments/files/36252695/Mountain.Adventure.DEMO.Slides.pptx)
